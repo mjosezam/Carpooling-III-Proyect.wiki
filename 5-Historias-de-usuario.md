@@ -1,3 +1,4 @@
+### Student App
 Yo como estudiante quiero poder registrarme en el sistema de la aplicación con mi perfil de Facebook, ademas quiero que en mi perfil queden almacenados mis datos para viajes futuros.
 
 Yo como estudiante quiero poder tener opciones en el carpooling para poder elegir con quien quiero viajar, ya sea amigo u otro estudiante.
@@ -6,6 +7,7 @@ Yo como estudiante quiero poder ver el tiempo estimado del viaje y visualizar el
 
 Yo como estudiante quiero que exista un sistema de calificaciones para poder evaluar a los conductores y ver como me evalúan a mi. Ademas, quiero saber cuando algún conductor me agrega a sus amigos y poder ver su información.
 
+### Driver App
 Yo como conductor quiero poder registrarme en el sistema con mi perfil de LinkedIn y poder guardar mis datos personales.
 
 Yo como conductor quiero poder agregar a mis amigos a mi perfil para tomarlos en cuenta en viajes futuros.
