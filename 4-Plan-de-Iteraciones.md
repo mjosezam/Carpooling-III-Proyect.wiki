@@ -1,1 +1,1 @@
-![](https://github.com/mjosezam/Carpooling-III-Proyect/blob/master/Plan%20de%20iteraciones%20%20-%20Hoja%201.pdf)
+![plan de iteraciones - hoja 1-1](https://user-images.githubusercontent.com/36578275/48465542-c0cd4480-e7a8-11e8-90e0-e58c07912220.png)
