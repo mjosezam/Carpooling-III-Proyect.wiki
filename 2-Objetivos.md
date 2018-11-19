@@ -1,5 +1,5 @@
 ### Objetivo General
-Diseñar e implementar un aplicación que utiliza estructuras de datos generales.
+*Diseñar e implementar un aplicación que utiliza estructuras de datos generales.
 
 ### Objetivos Especificos
 *Implementar la solución a un problema utilizando el paradigma orientado a objetos.
