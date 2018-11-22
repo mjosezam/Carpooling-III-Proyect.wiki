@@ -1,1 +1,1 @@
-.https://www.youtube.com/watch?v=XOF8aFU03ew (GPS)
+https://www.andrious.com/tutorials/android-real-time-location-tutorial/ (GPS)
