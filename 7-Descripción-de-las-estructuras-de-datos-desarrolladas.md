@@ -1,1 +1,1 @@
-.
+Para este proyecto se necesitan utilizar grafos con el fin de simular la duración de los recorridos de un lugar a otro. Para esto se utiliza un grafo dirigido que implementa vértices que guardan los nombres de los lugares, y arcos que conectan los vértices y tienen un peso que representa la dirección y duración del trayecto.
